@@ -1,7 +1,6 @@
-﻿# NAT (NatOdUa) Official Scoop Bucket
+# NAT (NatOdUa) Official Scoop Bucket
 
-Official [Scoop](https://scoop.sh/) bucket for open-source Windows utilities by **NAT (
-ertyog)**.
+Official [Scoop](https://scoop.sh/) bucket for open-source Windows utilities by **NAT (`nertyog`)**.
 
 ## Quick Start
 
@@ -14,8 +13,8 @@ scoop install natodua/visionat
 
 | App | Description | Homepage |
 | :--- | :--- | :--- |
-| **isionat** | Lightweight Windows 10/11 SDR display gamma, DDC/CI monitor brightness, Dark Boost & per-app LUT tray utility (~664 KB, MIT). | https://visionat.nat.od.ua/ |
+| **`visionat`** | Lightweight Windows 10/11 SDR display gamma, DDC/CI monitor brightness, Dark Boost & per-app LUT tray utility (~664 KB, MIT). | https://visionat.nat.od.ua/ |
 
 ## Updates
 
-Manifests track official GitHub Releases (checkver: "github", utoupdate) with verified SHA-256 checksums.
+Manifests track official GitHub Releases (`checkver: "github"`, `autoupdate`) with verified SHA-256 checksums.
