@@ -1,12 +1,12 @@
 {
-  "version": "2.4.2",
+  "version": "2.5.0",
   "description": "Lightweight Windows SDR display gamma, brightness, contrast and per-app LUT color control tray utility",
   "homepage": "https://github.com/NatOdUa/VisioNAT",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/NatOdUa/VisioNAT/releases/download/v2.4.2/VisioNAT-2.4.2-windows-portable.zip",
-      "hash": "ccfc72de30ac8408fafffa5b396e2bd46713901a6d4af85a3540a221da78501b"
+      "url": "https://github.com/NatOdUa/VisioNAT/releases/download/v2.5.0/VisioNAT-2.5.0-windows-portable.zip",
+      "hash": "e2688d5141613fa3c1f8280f52e689b9d457f0eaba40906ef540af166d96cb30"
     }
   },
   "bin": "VisioNAT.exe",
